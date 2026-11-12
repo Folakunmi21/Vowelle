@@ -1,0 +1,1 @@
+- When running GitHub CLI (`gh`) commands on Windows, always request escalated permissions (`sandbox_permissions = "require_escalated"`) so `gh` can access the Windows Credential Manager keyring and host PATH.
